@@ -1,0 +1,73 @@
+/* Dark-theme overrides for the vendored scroll-world engine.
+   The engine ships a LIGHT default theme and wraps its rules in `@layer sw`, so
+   these unlayered, `.story-world`-scoped rules win cleanly (see scrubEngine.js
+   injectCSS + the skill's "Dark / custom theme" gotcha). Without them the primary
+   CTA renders light-on-light and the glass chrome assumes a light background. */
+
+/* Primary CTA: fill with the active section accent, dark navy label for contrast
+   (the CTA lives on the mint finale, so mint + navy text reads cleanly). */
+.story-world .sw-btn--primary {
+  background: var(--sw-accent);
+  color: var(--sw-bg);
+}
+.story-world .sw-btn--ghost {
+  color: var(--sw-ink);
+  border-color: color-mix(in srgb, var(--sw-ink) 28%, transparent);
+}
+
+/* The engine's nav / route-label pills are tuned as light glass; darken them so
+   they read as Expenzez night-theme chrome. */
+.story-world .sw-nav {
+  background: color-mix(in srgb, var(--sw-accent) 12%, #10193a);
+  border-color: color-mix(in srgb, var(--sw-accent) 22%, transparent);
+}
+.story-world .sw-route__label {
+  color: var(--sw-ink);
+  background: #10193a;
+  border-color: color-mix(in srgb, var(--sw-accent) 24%, transparent);
+}
+
+/* Tag pills: accent-tinted on the dark canvas instead of white chips. */
+.story-world .sw-copy__tags li {
+  color: color-mix(in srgb, var(--sw-accent) 72%, #ffffff);
+  background: color-mix(in srgb, var(--sw-accent) 16%, transparent);
+  border-color: color-mix(in srgb, var(--sw-accent) 32%, transparent);
+}
+
+/* The engine's centred white sky-glow is calibrated for a light bg; soften it so
+   it doesn't wash out the navy behind the (mostly opaque) scenes. */
+.story-world .sw-sky__glow {
+  opacity: 0.45;
+}
+
+/* ---------------------------------------------------------------------------
+   Restore the engine's internal spacing.
+
+   src/index.css ships a global `* { margin: 0; padding: 0 }` reset. That reset is
+   UNLAYERED, so it beats every padding/margin the engine declares inside its
+   `@layer sw` block (layered styles always lose to unlayered ones, regardless of
+   specificity). The result is a silently collapsed layout: topbar flush to the
+   viewport edge, cramped nav/tag/button pills, and no vertical rhythm in the copy.
+
+   These re-assert the engine's own values (copied verbatim from scrubEngine.js),
+   scoped to `.story-world` and unlayered, so they win. Keep in sync if the
+   vendored engine is ever updated.
+   --------------------------------------------------------------------------- */
+.story-world .sw-topbar { padding: clamp(14px, 2.4vw, 26px) clamp(18px, 5vw, 64px); }
+.story-world .sw-nav { padding: 5px; }
+.story-world .sw-nav__item { padding: 7px 14px; }
+.story-world .sw-topcta { padding: 10px 20px; }
+.story-world .sw-copy__eyebrow { margin-top: 18px; }
+.story-world .sw-copy__title { margin: 12px 0 0; }
+.story-world .sw-copy__body { margin-top: 18px; }
+.story-world .sw-copy__tags { margin: 24px 0 0; padding: 0; }
+.story-world .sw-copy__tags li { padding: 7px 14px; }
+.story-world .sw-copy__cta { margin-top: 28px; }
+.story-world .sw-btn { padding: 13px 24px; }
+.story-world .sw-route { padding: 18px 10px; }
+.story-world .sw-route__label { padding: 5px 11px; }
+
+@media (max-width: 860px) {
+  .story-world .sw-route { padding: 14px 6px; }
+  .story-world .sw-btn { padding: 15px 26px; }
+}

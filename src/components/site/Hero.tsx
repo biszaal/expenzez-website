@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { ArrowRight, Lock, Smartphone, CheckCircle2, Sparkles, Apple, Play, Unlink } from "lucide-react";
 import { W, MAXW } from "../../theme/tokens";
 import { storeUrl } from "../../config/links";
@@ -82,6 +83,21 @@ const Hero: React.FC = () => (
             <Play size={16} />
             Get it on Android
           </a>
+          <Link
+            to="/story"
+            style={{
+              textDecoration: "none",
+              color: W.text,
+              fontWeight: 600,
+              fontSize: 14,
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 7,
+            }}
+          >
+            <Sparkles size={15} style={{ color: W.primary }} />
+            Take the tour
+          </Link>
           <a
             href="#features"
             style={{

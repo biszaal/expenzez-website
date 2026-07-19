@@ -13,8 +13,10 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = resolve(root, "build");
 
 // Routes worth shipping as static HTML. /download and /account-deletion are
-// noindex but still benefit from a real no-JS fallback.
-const ROUTES = ["/", "/privacy", "/terms", "/support", "/download", "/account-deletion"];
+// noindex but still benefit from a real no-JS fallback. /story is the immersive
+// scroll-world; it renders fast (no video fetched at build — clips lazy-load on
+// scroll) so it snapshots its own <title>/OG + crawlable copy without hanging.
+const ROUTES = ["/", "/story", "/privacy", "/terms", "/support", "/download", "/account-deletion"];
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -39,23 +41,33 @@ if (!existsSync(join(dist, "index.html"))) {
   process.exit(1);
 }
 
-// Minimal static server with SPA history fallback to index.html.
+// Capture the pristine built index.html BEFORE any route prerender overwrites it.
+// The SPA fallback must serve THIS (not the on-disk copy), so every route starts
+// from the static template with its `data-static-seo` tags intact and each page's
+// <Seo> can strip them and hoist its own. Otherwise the first prerendered route
+// ("/") bakes its React-hoisted canonical/og into build/index.html, and every
+// later route served via the fallback inherits — and can't remove — the homepage's
+// tags, producing duplicate canonical/og:url/description.
+const pristineIndex = await readFile(join(dist, "index.html"));
+
+// Minimal static server with SPA history fallback to the pristine index.html.
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, "http://localhost");
-    let filePath = join(dist, decodeURIComponent(url.pathname));
-    let isFile = existsSync(filePath) && (await stat(filePath)).isFile();
-    if (!isFile && extname(url.pathname) === "") {
-      filePath = join(dist, "index.html"); // SPA fallback
-      isFile = true;
-    }
-    if (!isFile) {
-      res.writeHead(404).end("Not found");
+    const filePath = join(dist, decodeURIComponent(url.pathname));
+    const isFile = existsSync(filePath) && (await stat(filePath)).isFile();
+    if (isFile) {
+      const body = await readFile(filePath);
+      res.writeHead(200, { "Content-Type": MIME[extname(filePath)] || "application/octet-stream" });
+      res.end(body);
       return;
     }
-    const body = await readFile(filePath);
-    res.writeHead(200, { "Content-Type": MIME[extname(filePath)] || "application/octet-stream" });
-    res.end(body);
+    if (extname(url.pathname) === "") {
+      res.writeHead(200, { "Content-Type": MIME[".html"] });
+      res.end(pristineIndex); // SPA fallback → always the pristine template
+      return;
+    }
+    res.writeHead(404).end("Not found");
   } catch (err) {
     res.writeHead(500).end(String(err));
   }

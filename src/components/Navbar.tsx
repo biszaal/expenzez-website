@@ -14,6 +14,9 @@ const LinksRow: React.FC<{ onNavigate?: () => void }> = ({ onNavigate }) => (
         {l.label}
       </a>
     ))}
+    <Link to="/story" onClick={onNavigate} className="nav-link" style={{ fontSize: 14, color: W.dim, textDecoration: "none", fontWeight: 500 }}>
+      Story
+    </Link>
     <Link to="/support" onClick={onNavigate} className="nav-link" style={{ fontSize: 14, color: W.dim, textDecoration: "none", fontWeight: 500 }}>
       Support
     </Link>
