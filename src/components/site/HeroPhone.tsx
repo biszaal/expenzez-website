@@ -3,7 +3,7 @@ import { Sparkles } from "lucide-react";
 import { W } from "../../theme/tokens";
 
 // Mini phone mockup of the app's Home screen. Sample data is illustrative
-// (a UI preview), not a claim — standard for an app store hero.
+// (a UI preview), not a claim: standard for an app store hero.
 const HeroPhone: React.FC = () => (
   <div
     style={{
@@ -45,7 +45,7 @@ const HeroPhone: React.FC = () => (
             width: 30,
             height: 30,
             borderRadius: 10,
-            background: "linear-gradient(135deg, #7DA0FF, #4E7CFF)",
+            background: "#4E7CFF",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -73,7 +73,7 @@ const HeroPhone: React.FC = () => (
           style={{
             marginTop: 6,
             display: "inline-block",
-            background: "rgba(95,227,161,0.14)",
+            background: "rgba(109,176,143,0.16)",
             color: W.lime,
             padding: "3px 8px",
             borderRadius: 7,
@@ -114,13 +114,7 @@ const HeroPhone: React.FC = () => (
         <div style={{ position: "relative", width: 56, height: 56 }}>
           <svg width="56" height="56" viewBox="0 0 56 56" style={{ transform: "rotate(-90deg)" }}>
             <circle cx="28" cy="28" r="22" fill="none" stroke="rgba(255,255,255,0.06)" strokeWidth="5" />
-            <circle cx="28" cy="28" r="22" fill="none" stroke="url(#hg)" strokeWidth="5" strokeLinecap="round" strokeDasharray="138.23" strokeDashoffset="44" />
-            <defs>
-              <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stopColor={W.primary} />
-                <stop offset="1" stopColor={W.lime} />
-              </linearGradient>
-            </defs>
+            <circle cx="28" cy="28" r="22" fill="none" stroke={W.primary} strokeWidth="5" strokeLinecap="round" strokeDasharray="138.23" strokeDashoffset="44" />
           </svg>
           <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: W.mono, fontSize: 13, fontWeight: 600, color: W.text }}>
             68%
@@ -129,7 +123,7 @@ const HeroPhone: React.FC = () => (
         <div style={{ flex: 1 }}>
           <div style={{ fontSize: 11, color: W.text, fontWeight: 600 }}>Monthly budget</div>
           <div style={{ fontSize: 9, color: W.dim, marginTop: 2 }}>£1,768 of £2,600</div>
-          <div style={{ display: "inline-block", marginTop: 4, fontSize: 8, fontWeight: 700, padding: "2px 6px", borderRadius: 5, background: "rgba(95,227,161,0.14)", color: W.lime }}>
+          <div style={{ display: "inline-block", marginTop: 4, fontSize: 8, fontWeight: 700, padding: "2px 6px", borderRadius: 5, background: "rgba(109,176,143,0.16)", color: W.lime }}>
             ON TRACK
           </div>
         </div>
@@ -141,7 +135,7 @@ const HeroPhone: React.FC = () => (
           marginTop: 10,
           padding: 11,
           borderRadius: 13,
-          background: "linear-gradient(135deg, rgba(78,124,255,0.18), rgba(95,227,161,0.06))",
+          background: "rgba(78,124,255,0.14)",
           border: "1px solid rgba(78,124,255,0.25)",
           display: "flex",
           gap: 9,
@@ -154,7 +148,7 @@ const HeroPhone: React.FC = () => (
             height: 24,
             borderRadius: 8,
             flexShrink: 0,
-            background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`,
+            background: W.primary,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",

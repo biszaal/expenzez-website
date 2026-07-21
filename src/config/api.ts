@@ -25,7 +25,7 @@ export async function subscribeEmail(email: string): Promise<void> {
       const data = await res.json();
       if (data?.error) message = data.error;
     } catch {
-      /* non-JSON error body — keep the default message */
+      /* non-JSON error body: keep the default message */
     }
     throw new Error(message);
   }

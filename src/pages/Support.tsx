@@ -58,7 +58,7 @@ const Support: React.FC = () => {
   return (
     <div className="support-page">
       <Seo
-        title="Expenzez Support & FAQ — Help with the app"
+        title="Expenzez Support & FAQ · Help with the app"
         description="Answers to common Expenzez questions: AI assistant, CSV import, budgets, credit tracking, security, and Android availability."
         path="/support"
       />
@@ -67,8 +67,8 @@ const Support: React.FC = () => {
         <div className="support-header">
           <h1>How can we help?</h1>
           <p>
-            Browse the FAQs below, reach out by email, or send us a message
-            — we usually reply within a day.
+            Browse the FAQs below, reach out by email, or send us a message,
+            and we usually reply within a day.
           </p>
         </div>
 
@@ -88,7 +88,7 @@ const Support: React.FC = () => {
             </div>
             <h3>In-app AI assistant</h3>
             <p>
-              Ask your AI assistant inside the app — it knows your data and
+              Ask your AI assistant inside the app, it knows your data and
               can answer instantly.
             </p>
             <span style={{ color: "rgba(26,20,48,0.42)", fontSize: "0.85rem" }}>
@@ -143,7 +143,7 @@ const Support: React.FC = () => {
               marginBottom: "2rem",
             }}
           >
-            Biszaal Tech Ltd · London, UK — we're here to help.
+            Biszaal Tech Ltd · London, UK. We're here to help.
           </p>
 
           <form
@@ -247,7 +247,7 @@ const Support: React.FC = () => {
                   border: "1px solid #a7f3d0",
                 }}
               >
-                Thanks — your message is on its way. We usually reply within a day.
+                Thanks, your message is on its way. We usually reply within a day.
               </p>
             )}
             {status === "error" && (

@@ -4,8 +4,8 @@ import { getConsent, grantConsent, denyConsent } from "../lib/analytics";
 
 const ConsentBanner: React.FC = () => {
   // Start "undecided" so the first client render matches the prerendered HTML
-  // (which always shows the banner). Then hide it for visitors who already chose
-  // — avoids a hydration mismatch for returning users.
+  // (which always shows the banner). Then hide it for visitors who already chose,
+  // avoiding a hydration mismatch for returning users.
   const [decided, setDecided] = useState(false);
   useEffect(() => {
     if (getConsent() !== null) setDecided(true);

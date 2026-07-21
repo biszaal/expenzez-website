@@ -1,4 +1,4 @@
-// Design tokens for the dark marketing site — shared with the app's look.
+// Design tokens for the dark marketing site, shared with the app's look.
 // Midnight Cobalt on deep navy (from the Claude Design handoff).
 // Cobalt #4E7CFF is accent-only (<10% of screen); navy surfaces, never pure black.
 export const W = {
@@ -14,7 +14,7 @@ export const W = {
   primary: "#4E7CFF",
   primaryDim: "#3559CC",
   primaryGlow: "rgba(78,124,255,0.35)",
-  lime: "#5FE3A1",
+  lime: "#6DB08F",
   rose: "#FF6B7A",
   cyan: "#7DA0FF",
   mono: '"Geist Mono", ui-monospace, SFMono-Regular, monospace',

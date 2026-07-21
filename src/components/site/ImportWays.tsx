@@ -20,7 +20,7 @@ const ways: Way[] = [
     accent: W.primary,
     bg: "rgba(78,124,255,0.16)",
     title: "Upload a bank statement PDF",
-    body: "Drop in the PDF your bank already gives you. Expenzez reads every transaction and categorises it with AI — no bank login, no Open Banking connection.",
+    body: "Drop in the PDF your bank already gives you. Expenzez reads every transaction and categorises it with AI, no bank login, no Open Banking connection.",
     shot: "/screenshot-1.png",
   },
   {
@@ -34,7 +34,7 @@ const ways: Way[] = [
   {
     icon: <PencilLine size={24} />,
     accent: W.lime,
-    bg: "rgba(95,227,161,0.16)",
+    bg: "rgba(109,176,143,0.18)",
     title: "Add cash & side income manually",
     body: "Log cash spending, tips, or freelance income in seconds. Everything lands in the same dashboard alongside your imported transactions.",
     shot: "/screenshot-3.png",
@@ -52,7 +52,7 @@ const ImportWays: React.FC = () => (
           <span style={{ color: W.faint }}>three private ways.</span>
         </h2>
         <p style={{ fontSize: 17, color: W.dim, lineHeight: 1.55, maxWidth: 560, margin: "18px auto 0" }}>
-          You stay in control of your data. Bring your transactions in however suits you — Expenzez never asks to log into your bank.
+          You stay in control of your data. Bring your transactions in however suits you: Expenzez never asks to log into your bank.
         </p>
       </Reveal>
 
@@ -61,7 +61,7 @@ const ImportWays: React.FC = () => (
           <Reveal key={w.title}>
             <div className={`how-row${i % 2 === 1 ? " how-row-rev" : ""}`}>
               <div className="how-stage">
-                <PhoneFrame src={w.shot} alt={`Expenzez — ${w.title}`} accent={w.accent} />
+                <PhoneFrame src={w.shot} alt={`Expenzez: ${w.title}`} accent={w.accent} />
               </div>
 
               <div className="how-copy">

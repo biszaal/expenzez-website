@@ -1,11 +1,11 @@
 import React from "react";
 
 /**
- * Hero-only ambient background — three stacked, pure-CSS loops behind the hero
+ * Hero-only ambient background: three stacked, pure-CSS loops behind the hero
  * content (see `.hero-bg`, `.ticker-layer`, `.hero-noise` in index.css):
- *   1. Drifting mesh-gradient blobs (purple / indigo / lime / cyan).
+ *   1. Drifting blurred colour blobs (purple / indigo / sage / cyan).
  *   2. Two rows of frosted "transaction" chips scrolling opposite directions.
- *   3. A faint SVG grain layer to kill gradient banding.
+ *   3. A faint SVG grain layer to kill colour-banding.
  * No JS animation, no video file. Respects prefers-reduced-motion via CSS.
  */
 
@@ -13,13 +13,13 @@ type Chip = { dot: string; label: string; amount: string };
 
 const ROW_ONE: Chip[] = [
   { dot: "#FF95B0", label: "Tesco Stores", amount: "£32.40" },
-  { dot: "#5FE3A1", label: "Salary · Lloyds", amount: "£2,950.00" },
+  { dot: "#6DB08F", label: "Salary · Lloyds", amount: "£2,950.00" },
   { dot: "#7AD4FF", label: "Uber", amount: "£14.50" },
   { dot: "#9CB4FF", label: "Spotify Premium", amount: "£9.99" },
   { dot: "#FFB48A", label: "Octopus Energy", amount: "£87.20" },
-  { dot: "#5FE3A1", label: "Refund · ASOS", amount: "£24.99" },
+  { dot: "#6DB08F", label: "Refund · ASOS", amount: "£24.99" },
   { dot: "#FFB48A", label: "Pret", amount: "£6.75" },
-  { dot: "#5FE3A1", label: "Transfer · Sarah", amount: "£45.00" },
+  { dot: "#6DB08F", label: "Transfer · Sarah", amount: "£45.00" },
 ];
 
 const ROW_TWO: Chip[] = [
@@ -28,9 +28,9 @@ const ROW_TWO: Chip[] = [
   { dot: "#7AD4FF", label: "Train · TfL", amount: "£2.80" },
   { dot: "#FF95B0", label: "ATM", amount: "£50.00" },
   { dot: "#9FAFFF", label: "Pension", amount: "£200.00" },
-  { dot: "#7BE5B0", label: "Gym", amount: "£39.00" },
+  { dot: "#7DAF95", label: "Gym", amount: "£39.00" },
   { dot: "#FFB48A", label: "Amazon UK", amount: "£18.45" },
-  { dot: "#5FE3A1", label: "Salary · part-time", amount: "£340.00" },
+  { dot: "#6DB08F", label: "Salary · part-time", amount: "£340.00" },
 ];
 
 // The set is rendered twice so a -50% translate loops seamlessly.

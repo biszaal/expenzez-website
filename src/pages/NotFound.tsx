@@ -6,7 +6,7 @@ import Seo from "../components/Seo";
 const NotFound: React.FC = () => (
   <section style={{ position: "relative", overflow: "hidden", minHeight: "70vh", display: "flex", alignItems: "center" }}>
     <Seo
-      title="Page not found — Expenzez"
+      title="Page not found · Expenzez"
       description="The page you were looking for doesn't exist."
       path="/404"
       noindex
@@ -19,9 +19,11 @@ const NotFound: React.FC = () => (
         top: -160,
         left: "50%",
         transform: "translateX(-50%)",
-        width: 800,
-        height: 500,
-        background: "radial-gradient(ellipse, rgba(78,124,255,0.18), transparent 62%)",
+        width: 600,
+        height: 320,
+        borderRadius: "50%",
+        background: "rgba(78,124,255,0.3)",
+        filter: "blur(90px)",
         pointerEvents: "none",
       }}
     />
@@ -35,10 +37,7 @@ const NotFound: React.FC = () => (
           style={{
             fontFamily: "Fraunces, serif",
             fontStyle: "italic",
-            background: `linear-gradient(135deg, ${W.primary}, ${W.lime})`,
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
+            color: W.primary,
           }}
         >
           unplanned
@@ -57,7 +56,7 @@ const NotFound: React.FC = () => (
             padding: "14px 24px",
             borderRadius: 14,
             textDecoration: "none",
-            background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`,
+            background: W.primary,
             color: "#fff",
             fontWeight: 600,
             fontSize: 15,

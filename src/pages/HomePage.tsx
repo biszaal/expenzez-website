@@ -12,8 +12,8 @@ import BigCTA from "../components/site/BigCTA";
 const HomePage: React.FC = () => (
   <div className="home">
     <Seo
-      title="Expenzez — AI money insights, no bank login required"
-      description="No bank connection needed. Upload your UK bank statement and get instant AI spending insights, smart budgets, and credit tracking — free on iOS & Android."
+      title="Expenzez · AI money insights, no bank login required"
+      description="No bank connection needed. Upload your UK bank statement and get instant AI spending insights, smart budgets, and credit tracking. Free on iOS & Android."
       path="/"
     />
     <AppSchema />

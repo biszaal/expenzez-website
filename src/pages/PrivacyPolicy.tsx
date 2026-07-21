@@ -5,7 +5,7 @@ const PrivacyPolicy: React.FC = () => {
   return (
     <div className="privacy-page">
       <Seo
-        title="Privacy Policy — Expenzez"
+        title="Privacy Policy · Expenzez"
         description="How Expenzez collects, uses, and protects your data. UK GDPR compliant."
         path="/privacy"
       />
@@ -57,7 +57,7 @@ const PrivacyPolicy: React.FC = () => {
               <li>Name and username</li>
               <li>Email address</li>
               <li>Date of birth (used to confirm you are 18 or over)</li>
-              <li>Phone number (optional — used for account security if you provide it)</li>
+              <li>Phone number (optional, used for account security if you provide it)</li>
               <li>Address (optional)</li>
             </ul>
 
@@ -78,16 +78,16 @@ const PrivacyPolicy: React.FC = () => {
             <p>
               Paid subscriptions (Expenzez Pro) are purchased and billed through the Apple App Store or
               Google Play and managed via RevenueCat. We receive your subscription status (for example,
-              active or expired) but <strong>we do not receive or store your card or payment details</strong> —
+              active or expired) but <strong>we do not receive or store your card or payment details</strong>;
               those are handled by Apple, Google and their payment processors.
             </p>
 
             <h3>3.4 Device and usage information</h3>
             <ul>
               <li>Device type, operating system and app version</li>
-              <li>App-usage analytics (screens viewed, features used) — <strong>only if you consent</strong></li>
-              <li>Crash and diagnostic reports — <strong>only if you consent</strong></li>
-              <li>Advertising identifiers (such as the Apple IDFA or the Google Advertising ID) and limited ad-interaction data — used by our advertising partner to show ads in the free version of the app (see section 7). <strong>Expenzez Pro subscribers do not see ads.</strong></li>
+              <li>App-usage analytics (screens viewed, features used), <strong>only if you consent</strong></li>
+              <li>Crash and diagnostic reports, <strong>only if you consent</strong></li>
+              <li>Advertising identifiers (such as the Apple IDFA or the Google Advertising ID) and limited ad-interaction data, used by our advertising partner to show ads in the free version of the app (see section 7). <strong>Expenzez Pro subscribers do not see ads.</strong></li>
             </ul>
             <p>
               Analytics and crash reporting are switched <strong>off by default</strong>. You can turn them
@@ -170,12 +170,12 @@ const PrivacyPolicy: React.FC = () => {
               who process it on our behalf under contract, and only as needed to run the Service:
             </p>
             <ul>
-              <li><strong>Amazon Web Services (AWS)</strong> — secure cloud hosting and database storage (London / UK region)</li>
-              <li><strong>OpenAI</strong> — AI transaction categorisation and insights (United States)</li>
-              <li><strong>Google / Firebase</strong> — app analytics and (where used) sign-in and address lookup (only with your consent for analytics)</li>
-              <li><strong>Sentry</strong> — crash and error diagnostics (only with your consent)</li>
-              <li><strong>RevenueCat, Apple and Google</strong> — subscription management and billing</li>
-              <li><strong>Google AdMob</strong> — advertising in the free version of the app (see section 7)</li>
+              <li><strong>Amazon Web Services (AWS)</strong>: secure cloud hosting and database storage (London / UK region)</li>
+              <li><strong>OpenAI</strong>: AI transaction categorisation and insights (United States)</li>
+              <li><strong>Google / Firebase</strong>: app analytics and (where used) sign-in and address lookup (only with your consent for analytics)</li>
+              <li><strong>Sentry</strong>: crash and error diagnostics (only with your consent)</li>
+              <li><strong>RevenueCat, Apple and Google</strong>: subscription management and billing</li>
+              <li><strong>Google AdMob</strong>: advertising in the free version of the app (see section 7)</li>
             </ul>
             <p>
               We may also disclose data where required by law, to protect our rights or users' safety, or
@@ -284,7 +284,7 @@ const PrivacyPolicy: React.FC = () => {
               accept them via the cookie banner. In the app, analytics and crash-reporting identifiers are
               used only if you opt in under <strong>Settings → Data &amp; Privacy</strong>. You can change
               your choice at any time. In the free version of the app, advertising identifiers are also used
-              to show ads — see section 7. Expenzez Pro removes ads.
+              to show ads; see section 7. Expenzez Pro removes ads.
             </p>
           </section>
 

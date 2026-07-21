@@ -7,7 +7,7 @@ export const faqs: Faq[] = [
   {
     question: "How does the AI financial assistant work?",
     answer:
-      'The assistant analyses your spending, income, and goals to surface personalised insights. Ask anything in plain English — "Where am I spending most this month?", "Can I afford this purchase?" — and it answers using your actual data, not generic advice.',
+      'The assistant analyses your spending, income, and goals to surface personalised insights. Ask anything in plain English, like "Where am I spending most this month?" or "Can I afford this purchase?", and it answers using your actual data, not generic advice.',
   },
   {
     question: "How do I add transactions?",
@@ -17,7 +17,7 @@ export const faqs: Faq[] = [
   {
     question: "Can Expenzez help me save money?",
     answer:
-      "Yes — it spots forgotten subscriptions, flags categories drifting over budget, suggests realistic budget adjustments, and benchmarks your spending against UK averages so you see exactly where to trim.",
+      "Yes: it spots forgotten subscriptions, flags categories drifting over budget, suggests realistic budget adjustments, and benchmarks your spending against UK averages so you see exactly where to trim.",
   },
   {
     question: "Does it track my credit score and credit cards?",
@@ -42,6 +42,6 @@ export const faqs: Faq[] = [
   {
     question: "Is Expenzez available on Android?",
     answer:
-      "Yes — Expenzez is available on both the Apple App Store and Google Play. Download on iOS or Android and your data syncs across both.",
+      "Yes, Expenzez is available on both the Apple App Store and Google Play. Download on iOS or Android and your data syncs across both.",
   },
 ];
