@@ -8,7 +8,7 @@ interface Props {
 }
 
 /**
- * Presents a tall app screenshot inside a premium phone mockup — full screen
+ * Presents a tall app screenshot inside a premium phone mockup, full screen
  * visible (no awkward crop), floating in an accent-tinted glow. The 3D tilt and
  * hover-straighten live in index.css (`.phone-frame`), and collapse flat on
  * mobile / reduced-motion.
@@ -22,7 +22,8 @@ const PhoneFrame: React.FC<Props> = ({ src, alt, accent }) => (
         position: "absolute",
         width: "118%",
         height: "72%",
-        background: `radial-gradient(ellipse, ${accent}, transparent 68%)`,
+        borderRadius: "50%",
+        background: accent,
         opacity: 0.22,
         filter: "blur(55px)",
         pointerEvents: "none",

@@ -51,7 +51,7 @@ const AccountDeletion: React.FC = () => {
             </div>
             <h1>Request received</h1>
             <p>
-              Thanks — your deletion request for <strong>{email}</strong> has been
+              Thanks, your deletion request for <strong>{email}</strong> has been
               received by our privacy team.
             </p>
           </div>

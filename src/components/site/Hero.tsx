@@ -20,10 +20,7 @@ const Hero: React.FC = () => (
           <span
             style={{
               fontFamily: "Fraunces, serif",
-              background: `linear-gradient(135deg, ${W.primary}, ${W.lime})`,
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
+              color: W.primary,
               fontStyle: "italic",
             }}
           >
@@ -46,7 +43,7 @@ const Hero: React.FC = () => (
               padding: "15px 24px",
               borderRadius: 14,
               textDecoration: "none",
-              background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`,
+              background: W.primary,
               color: "#fff",
               fontWeight: 600,
               fontSize: 15,
@@ -99,7 +96,7 @@ const Hero: React.FC = () => (
           </a>
         </div>
 
-        {/* Honest trust strip — no fabricated metrics or ratings */}
+        {/* Honest trust strip: no fabricated metrics or ratings */}
         <div style={{ marginTop: 36, display: "flex", gap: 22, alignItems: "center", flexWrap: "wrap", color: W.dim, fontSize: 13 }}>
           <span style={{ display: "inline-flex", alignItems: "center", gap: 7 }}>
             <Lock size={14} /> Bank-grade encryption
@@ -108,7 +105,7 @@ const Hero: React.FC = () => (
             <Smartphone size={14} /> Face ID &amp; PIN
           </span>
           <span style={{ display: "inline-flex", alignItems: "center", gap: 7 }}>
-            <CheckCircle2 size={14} /> Free — no card needed
+            <CheckCircle2 size={14} /> Free, no card needed
           </span>
           <span style={{ display: "inline-flex", alignItems: "center", gap: 7 }}>
             <Unlink size={14} /> No bank login ever required
@@ -120,7 +117,7 @@ const Hero: React.FC = () => (
         <div className="floaty">
           <HeroPhone />
         </div>
-        {/* Floating AI insight card — no bank/sync claim */}
+        {/* Floating AI insight card: no bank/sync claim */}
         <div
           className="floaty-card"
           style={{
@@ -143,7 +140,7 @@ const Hero: React.FC = () => (
                 width: 28,
                 height: 28,
                 borderRadius: 9,
-                background: "rgba(95,227,161,0.16)",
+                background: "rgba(109,176,143,0.18)",
                 color: W.lime,
                 display: "flex",
                 alignItems: "center",

@@ -4,16 +4,13 @@ import typography from "@tailwindcss/typography";
 export default {
   content: ["./src/**/*.{js,jsx,ts,tsx}", "./index.html"],
   safelist: [
-    "bg-gradient-to-r",
-    "from-primary-500",
-    "to-primary-700",
     "bg-clip-text",
     "text-transparent",
   ],
   theme: {
     extend: {
       colors: {
-        // Electric purple — matches app theme primary
+        // Electric purple, matches app theme primary
         primary: {
           50: "#F5EFFD",
           100: "#E8DAFB",
@@ -26,7 +23,7 @@ export default {
           800: "#36156D",
           900: "#270F50",
         },
-        // Lime — matches app secondary / positive
+        // Lime, matches app secondary / positive
         lime: {
           50: "#F1F8E1",
           100: "#E2F1C3",
@@ -37,7 +34,7 @@ export default {
           600: "#496B14",
           700: "#3F5B12",
         },
-        // Cyan — matches app accent
+        // Cyan, matches app accent
         cyan: {
           50: "#E6F2FA",
           100: "#C5E0F1",
@@ -97,9 +94,6 @@ export default {
           "0%": { transform: "translateY(24px)", opacity: "0" },
           "100%": { transform: "translateY(0)", opacity: "1" },
         },
-      },
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
       },
     },
   },

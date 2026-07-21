@@ -12,7 +12,7 @@ const container = document.getElementById("root") as HTMLElement;
 // unfurls, and fast first paint. On the client we mount a fresh root rather
 // than hydrate: React replaces the static markup with an identical tree, which
 // sidesteps hydration mismatches from React 19 metadata hoisting and from
-// animated/markup that differs from the snapshot. SEO is unaffected — bots read
+// animated/markup that differs from the snapshot. SEO is unaffected: bots read
 // the served prerendered HTML.
 ReactDOM.createRoot(container).render(
   <React.StrictMode>

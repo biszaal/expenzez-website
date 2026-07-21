@@ -23,7 +23,7 @@ const SubscribeForm: React.FC = () => {
     try {
       await subscribeEmail(email);
       setStatus("success");
-      setMessage("Thanks — you're subscribed!");
+      setMessage("Thanks, you're subscribed!");
       setEmail("");
     } catch (err: any) {
       setStatus("error");

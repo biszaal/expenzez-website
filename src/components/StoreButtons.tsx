@@ -10,7 +10,7 @@ interface Props {
 
 /**
  * The two app-store action buttons (App Store + Google Play) with click
- * tracking. Returns a fragment — wrap it in the layout container the surface
+ * tracking. Returns a fragment: wrap it in the layout container the surface
  * needs (e.g. `.button-group` or `.cta-buttons`).
  */
 const StoreButtons: React.FC<Props> = ({ location, variant = "primary" }) => {

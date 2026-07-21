@@ -66,7 +66,7 @@ const Pricing: React.FC = () => (
               border: `1px solid ${W.borderHi}`,
             }}
           >
-            Get started — free
+            Get started, free
           </Link>
         </div>
         </Reveal>
@@ -79,7 +79,7 @@ const Pricing: React.FC = () => (
             padding: 32,
             borderRadius: 24,
             position: "relative",
-            background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`,
+            background: W.primary,
             border: `1px solid ${W.primary}`,
             color: "#fff",
             boxShadow: `0 24px 60px ${W.primaryGlow}`,
@@ -87,7 +87,7 @@ const Pricing: React.FC = () => (
             width: "100%",
           }}
         >
-          <div style={{ position: "absolute", top: -80, right: -80, width: 280, height: 280, background: "radial-gradient(circle, rgba(95,227,161,0.3), transparent 65%)", pointerEvents: "none" }} />
+          <div style={{ position: "absolute", top: -80, right: -80, width: 220, height: 220, borderRadius: "50%", background: "rgba(109,176,143,0.35)", filter: "blur(50px)", pointerEvents: "none" }} />
           <div style={{ position: "relative" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <div style={{ fontSize: 14, fontWeight: 700 }}>Pro</div>

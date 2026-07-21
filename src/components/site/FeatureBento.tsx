@@ -45,15 +45,15 @@ const FeatureBento: React.FC = () => (
             gridRow: "span 2",
             padding: 36,
             borderRadius: 28,
-            background: "linear-gradient(135deg, rgba(78,124,255,0.16), rgba(95,227,161,0.04))",
+            background: "rgba(78,124,255,0.1)",
             border: `1px solid ${W.borderHi}`,
             position: "relative",
             overflow: "hidden",
           }}
         >
-          <div style={{ position: "absolute", top: -100, right: -100, width: 400, height: 400, background: "radial-gradient(circle, rgba(78,124,255,0.2), transparent 65%)", pointerEvents: "none" }} />
+          <div style={{ position: "absolute", top: -100, right: -100, width: 300, height: 300, borderRadius: "50%", background: "rgba(78,124,255,0.3)", filter: "blur(70px)", pointerEvents: "none" }} />
           <div style={{ position: "relative" }}>
-            <div style={{ ...iconWrap(`linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`, "#fff"), width: 48, height: 48, borderRadius: 14, boxShadow: `0 12px 28px ${W.primaryGlow}` }}>
+            <div style={{ ...iconWrap(W.primary, "#fff"), width: 48, height: 48, borderRadius: 14, boxShadow: `0 12px 28px ${W.primaryGlow}` }}>
               <Sparkles size={24} />
             </div>
             <div style={{ fontSize: 11, color: W.primary, fontWeight: 700, letterSpacing: 1, marginTop: 28 }}>EXPENZEZ AI</div>
@@ -64,11 +64,11 @@ const FeatureBento: React.FC = () => (
               "How am I doing this month?" "Can I afford a holiday in August?" Your personal money assistant, available 24/7.
             </p>
             <div style={{ marginTop: 24, display: "flex", flexDirection: "column", gap: 10, maxWidth: 360 }}>
-              <div style={{ alignSelf: "flex-end", padding: "8px 14px", borderRadius: "14px 14px 4px 14px", background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`, fontSize: 13.5, color: "#fff", fontWeight: 500 }}>
+              <div style={{ alignSelf: "flex-end", padding: "8px 14px", borderRadius: "14px 14px 4px 14px", background: W.primary, fontSize: 13.5, color: "#fff", fontWeight: 500 }}>
                 Can I afford £400 on a flight?
               </div>
               <div style={{ alignSelf: "flex-start", padding: "10px 14px", borderRadius: "4px 14px 14px 14px", background: W.card, border: `1px solid ${W.border}`, fontSize: 13.5, color: W.text }}>
-                Yes — you'll still have <span style={{ color: W.lime, fontWeight: 700, fontFamily: W.mono }}>£612</span> safe spending this month.
+                Yes, you'll still have <span style={{ color: W.lime, fontWeight: 700, fontFamily: W.mono }}>£612</span> safe spending this month.
               </div>
             </div>
           </div>
@@ -87,7 +87,7 @@ const FeatureBento: React.FC = () => (
 
         {/* Budgets */}
         <div className="lift" style={tileBase}>
-          <div style={iconWrap("rgba(95,227,161,0.14)", W.lime)}>
+          <div style={iconWrap("rgba(109,176,143,0.16)", W.lime)}>
             <Target size={22} />
           </div>
           <div style={{ fontSize: 18, fontWeight: 600, marginTop: 18, color: W.text, letterSpacing: -0.3 }}>Budgets that actually work</div>
@@ -111,7 +111,7 @@ const FeatureBento: React.FC = () => (
           </div>
         </div>
 
-        {/* Subscriptions — flag recurring charges from your transactions (no bank auto-cancel) */}
+        {/* Subscriptions: flag recurring charges from your transactions (no bank auto-cancel) */}
         <div className="lift" style={tileBase}>
           <div style={iconWrap("rgba(78,124,255,0.18)", "#9CB4FF")}>
             <RefreshCw size={22} />

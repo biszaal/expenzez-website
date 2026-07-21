@@ -62,7 +62,7 @@ const Footer: React.FC = () => (
       <div className="footer-grid" style={{ display: "grid", gridTemplateColumns: "1.4fr 1fr 1fr 1fr 1fr", gap: 48 }}>
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
-            <div style={{ position: "relative", width: 32, height: 32, borderRadius: 9, background: `linear-gradient(135deg, ${W.cyan}, ${W.primary} 55%, ${W.primaryDim})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <div style={{ position: "relative", width: 32, height: 32, borderRadius: 9, background: W.primary, display: "flex", alignItems: "center", justifyContent: "center" }}>
               <span style={{ fontFamily: "'Baloo 2', system-ui, sans-serif", fontWeight: 800, fontSize: 21, lineHeight: 1, color: "#EEF1FA", marginTop: -1 }}>e</span>
               <svg width="10" height="10" viewBox="0 0 24 24" aria-hidden style={{ position: "absolute", top: 4, right: 4 }}>
                 <path d="M12 1 Q13.4 8.6 23 11 Q13.4 13.4 12 23 Q10.6 13.4 1 11 Q10.6 8.6 12 1 Z" fill="#EEF1FA" />

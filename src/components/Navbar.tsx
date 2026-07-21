@@ -20,7 +20,7 @@ const LinksRow: React.FC<{ onNavigate?: () => void }> = ({ onNavigate }) => (
   </>
 );
 
-// The Expenzez "Spark" mark — cobalt squircle, chunky Baloo 2 "e", ivory sparkle.
+// The Expenzez "Spark" mark: cobalt squircle, chunky Baloo 2 "e", ivory sparkle.
 const Logo: React.FC = () => (
   <Link to="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
     <div
@@ -29,7 +29,7 @@ const Logo: React.FC = () => (
         width: 34,
         height: 34,
         borderRadius: 9,
-        background: `linear-gradient(135deg, ${W.cyan}, ${W.primary} 55%, ${W.primaryDim})`,
+        background: W.primary,
         display: "flex",
         alignItems: "center",
         justifyContent: "center",

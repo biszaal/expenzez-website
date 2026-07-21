@@ -35,7 +35,7 @@ const MIME = {
 };
 
 if (!existsSync(join(dist, "index.html"))) {
-  console.error("✗ prerender: build/index.html not found — run `vite build` first.");
+  console.error("✗ prerender: build/index.html not found, run `vite build` first.");
   process.exit(1);
 }
 
@@ -73,9 +73,9 @@ try {
   });
 } catch (err) {
   // Prerendering is a progressive enhancement. If headless Chromium isn't
-  // available (e.g. a CI image without it), don't fail the build — the SPA
+  // available (e.g. a CI image without it), don't fail the build; the SPA
   // output is already complete and renders client-side.
-  console.warn(`⚠ prerender skipped — could not launch headless Chromium: ${err.message}`);
+  console.warn(`⚠ prerender skipped, could not launch headless Chromium: ${err.message}`);
   console.warn("  Shipping the client-rendered SPA build instead.");
   server.close();
   process.exit(0);
@@ -123,7 +123,7 @@ try {
 }
 
 if (failures) {
-  // Don't fail the deploy over individual routes — they still work as SPA.
+  // Don't fail the deploy over individual routes; they still work as SPA.
   console.warn(`⚠ prerender finished with ${failures} route(s) served as SPA.`);
 }
 console.log("✓ prerender complete.");

@@ -16,7 +16,7 @@ const BigCTA: React.FC = () => (
         textAlign: "center",
         position: "relative",
         overflow: "hidden",
-        background: `linear-gradient(135deg, ${W.primary}, ${W.primaryDim})`,
+        background: W.primary,
         boxShadow: `0 40px 100px ${W.primaryGlow}`,
       }}
     >
@@ -26,9 +26,11 @@ const BigCTA: React.FC = () => (
           top: -120,
           left: "50%",
           transform: "translateX(-50%)",
-          width: 800,
-          height: 500,
-          background: "radial-gradient(ellipse, rgba(95,227,161,0.4), transparent 65%)",
+          width: 600,
+          height: 320,
+          borderRadius: "50%",
+          background: "rgba(109,176,143,0.4)",
+          filter: "blur(90px)",
           pointerEvents: "none",
         }}
       />

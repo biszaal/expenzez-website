@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 /* ============================================================
-   Expenzez Marketing — design language aligned with the app
-   Electric purple primary  · Lime accent · Geist typography
+   Expenzez Marketing, design language aligned with the app
+   Electric purple primary  · Sage accent · Geist typography
    ============================================================ */
 
 :root {
-  /* Dark fintech theme — Midnight Cobalt (#4E7CFF) + mint (#5FE3A1) on deep navy.
-     Var names kept on the purple-/lime- prefixes for stability; values are now cobalt/mint. */
+  /* Dark fintech theme: Midnight Cobalt (#4E7CFF) + sage (#6DB08F) on deep navy.
+     Var names kept on the purple-/lime- prefixes for stability; values are now cobalt/sage. */
   --purple-50: #EAEFFE;
   --purple-100: #D6E0FE;
   --purple-200: #B0C4FC;
@@ -22,10 +22,10 @@
   --purple-900: #16245A;
   --purple-glow: rgba(78, 124, 255, 0.35);
 
-  --lime-100: #C6F1DE;
-  --lime-500: #5FE3A1;
-  --lime-600: #4FD391;
-  --lime-700: #3FC07F;
+  --lime-100: #CFE2D9;
+  --lime-500: #6DB08F;
+  --lime-600: #569F7A;
+  --lime-700: #478566;
 
   --cyan-500: #7DA0FF;
   --cyan-600: #5A7BE8;
@@ -140,7 +140,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--purple-500) 0%, var(--purple-700) 100%);
+  background: var(--purple-500);
   color: #fff;
   box-shadow: var(--shadow-glow);
 }
@@ -190,7 +190,7 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--purple-500) 0%, var(--purple-700) 100%);
+  background: var(--purple-500);
   color: #fff;
   box-shadow: var(--shadow-glow);
 }
@@ -237,24 +237,7 @@ body {
   padding: 5rem 0 4rem;
   text-align: center;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 12% 18%, rgba(37, 71, 240, 0.14), transparent 55%),
-    radial-gradient(circle at 88% 28%, rgba(45, 125, 184, 0.12), transparent 50%),
-    radial-gradient(circle at 50% 110%, rgba(95, 227, 161, 0.18), transparent 55%),
-    var(--bg);
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(37, 71, 240, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(37, 71, 240, 0.04) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.6) 0%, transparent 70%);
-  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.6) 0%, transparent 70%);
-  pointer-events: none;
+  background: var(--bg);
 }
 
 .hero-content {
@@ -295,10 +278,7 @@ body {
 }
 
 .hero h1 .accent {
-  background: linear-gradient(135deg, var(--purple-500) 0%, var(--purple-700) 60%, var(--cyan-500) 110%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--purple-500);
 }
 
 .hero p.lede {
@@ -459,7 +439,7 @@ body {
   display: inline-flex;
   width: 48px;
   height: 48px;
-  background: linear-gradient(135deg, var(--purple-500) 0%, var(--purple-700) 100%);
+  background: var(--purple-500);
   border-radius: var(--radius-md);
   align-items: center;
   justify-content: center;
@@ -469,12 +449,12 @@ body {
 }
 
 .feature-icon.lime {
-  background: linear-gradient(135deg, var(--lime-500) 0%, var(--lime-700) 100%);
+  background: var(--lime-500);
   box-shadow: 0 8px 16px -6px rgba(19, 160, 107, 0.45);
 }
 
 .feature-icon.cyan {
-  background: linear-gradient(135deg, var(--cyan-500) 0%, var(--cyan-600) 100%);
+  background: var(--cyan-500);
   box-shadow: 0 8px 16px -6px rgba(45, 125, 184, 0.45);
 }
 
@@ -558,23 +538,13 @@ body {
 
 .cta-card {
   position: relative;
-  background: linear-gradient(135deg, var(--night) 0%, var(--purple-800) 50%, var(--purple-600) 100%);
+  background: var(--purple-800);
   border-radius: var(--radius-2xl);
   padding: 4rem 2rem;
   text-align: center;
   color: #fff;
   overflow: hidden;
   box-shadow: 0 30px 70px -20px rgba(37, 71, 240, 0.50);
-}
-
-.cta-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 15% 30%, rgba(95, 227, 161, 0.18), transparent 40%),
-    radial-gradient(circle at 85% 80%, rgba(91, 200, 255, 0.18), transparent 40%);
-  pointer-events: none;
 }
 
 .cta-card > * {
@@ -782,11 +752,14 @@ body {
 .terms-page::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 280px;
-  background: radial-gradient(circle at 50% 0%, rgba(37, 71, 240, 0.12), transparent 70%);
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 320px;
+  border-radius: 50%;
+  background: rgba(37, 71, 240, 0.3);
+  filter: blur(70px);
   pointer-events: none;
 }
 
@@ -838,7 +811,7 @@ body {
   width: 48px;
   height: 48px;
   margin-bottom: 1.25rem;
-  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+  background: var(--purple-500);
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
@@ -998,7 +971,7 @@ body {
 .form-submit {
   width: 100%;
   padding: 1rem;
-  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+  background: var(--purple-500);
   color: #fff;
   border: none;
   border-radius: var(--radius-pill);
@@ -1099,7 +1072,7 @@ body {
 }
 
 .privacy-footer-box {
-  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+  background: var(--purple-500);
   color: #fff;
   border-radius: var(--radius-md);
   padding: 1.5rem;
@@ -1147,7 +1120,8 @@ body {
 .support-page::before,
 .privacy-page::before,
 .terms-page::before {
-  background: radial-gradient(circle at 50% 0%, rgba(78, 124, 255, 0.16), transparent 70%);
+  background: rgba(78, 124, 255, 0.35);
+  filter: blur(80px);
 }
 
 .faq-question:hover {
@@ -1160,7 +1134,7 @@ body {
 }
 
 /* ============================================================
-   Dark marketing homepage — responsive layout
+   Dark marketing homepage: responsive layout
    (sections use inline styles; these adapt them to small screens)
    ============================================================ */
 .hero-grid {
@@ -1198,7 +1172,7 @@ body {
 }
 
 /* ============================================================
-   Motion system — scroll reveals, hover lift, perpetual micro-motion.
+   Motion system: scroll reveals, hover lift, perpetual micro-motion.
    Reveal uses `translate`/`opacity`; `.lift` owns `transform`, so the two
    never clobber each other's transition. transform/opacity only (GPU).
    ============================================================ */
@@ -1273,7 +1247,7 @@ body {
 }
 
 /* ============================================================
-   Hero animated background — drifting mesh blobs + a transaction
+   Hero animated background: drifting mesh blobs + a transaction
    ticker + film grain. Pure CSS, loops forever, hero section only.
    Layers sit behind hero content (which uses z-index: 2).
    ============================================================ */
@@ -1286,7 +1260,7 @@ body {
   overflow: hidden;
 }
 
-/* Layer 1 — drifting mesh blobs */
+/* Layer 1: drifting mesh blobs */
 .hero-bg .blob {
   position: absolute;
   border-radius: 50%;
@@ -1296,23 +1270,23 @@ body {
 }
 .hero-bg .blob-1 {
   width: 600px; height: 600px; top: -180px; left: -120px;
-  background: radial-gradient(circle, #4e7cff, transparent 65%);
+  background: #4e7cff;
   animation: drift1 22s ease-in-out infinite;
 }
 .hero-bg .blob-2 {
   width: 500px; height: 500px; top: 120px; right: -100px;
-  background: radial-gradient(circle, #3559cc, transparent 65%);
+  background: #3559cc;
   animation: drift2 28s ease-in-out infinite;
 }
 .hero-bg .blob-3 {
   width: 400px; height: 400px; bottom: -120px; left: 30%;
-  background: radial-gradient(circle, rgba(95, 227, 161, 0.6), transparent 65%);
+  background: rgba(109, 176, 143, 0.6);
   animation: drift3 32s ease-in-out infinite;
   opacity: 0.35;
 }
 .hero-bg .blob-4 {
   width: 350px; height: 350px; top: 40%; left: 40%;
-  background: radial-gradient(circle, #5bc8ff, transparent 65%);
+  background: #5bc8ff;
   animation: drift4 26s ease-in-out infinite;
   opacity: 0.25;
 }
@@ -1322,8 +1296,8 @@ body {
 @keyframes drift3 { 0%, 100% { transform: translate(0, 0) scale(1); }   50% { transform: translate(60px, -80px) scale(1.15); } }
 @keyframes drift4 { 0%, 100% { transform: translate(0, 0); }            50% { transform: translate(-70px, -50px); } }
 
-/* Layer 2 — transaction ticker. Masked so chips only live in the open space
-   to the right of the (left-aligned) hero copy — they must never sit over the
+/* Layer 2: transaction ticker. Masked so chips only live in the open space
+   to the right of the (left-aligned) hero copy; they must never sit over the
    headline, pill, CTAs or trust text. */
 .ticker-layer {
   opacity: 0.32;
@@ -1361,7 +1335,7 @@ body {
 .ticker-row .chip i { width: 6px; height: 6px; border-radius: 3px; display: inline-block; }
 .ticker-row .chip b { font-family: "Geist Mono", ui-monospace, monospace; font-weight: 600; color: #f4f1fa; }
 
-/* Layer 3 — film grain */
+/* Layer 3: film grain */
 .hero-noise {
   opacity: 0.04;
   mix-blend-mode: overlay;
@@ -1375,7 +1349,7 @@ body {
   .hero-noise { display: none; }
 }
 
-/* The hero stacks to one column at 860px — no safe right-hand gap remains for
+/* The hero stacks to one column at 860px, so no safe right-hand gap remains for
    the ticker, so hide it rather than risk overlapping the copy. */
 @media (max-width: 860px) {
   .ticker-layer { display: none; }
@@ -1387,7 +1361,7 @@ body {
 }
 
 /* ============================================================
-   ImportWays — editorial zig-zag rows (replaces 3 equal cards)
+   ImportWays: editorial zig-zag rows (replaces 3 equal cards)
    ============================================================ */
 .how-row {
   display: grid;

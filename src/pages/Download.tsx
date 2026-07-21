@@ -34,7 +34,7 @@ const Download: React.FC = () => {
     <section className="section">
       <div className="container" style={{ textAlign: "center", maxWidth: 560 }}>
         <Seo
-          title="Download Expenzez — iOS & Android"
+          title="Download Expenzez · iOS & Android"
           description="Get Expenzez on iPhone or Android. AI-powered expense tracking built for the UK."
           path="/download"
           noindex

@@ -6,7 +6,7 @@ import Reveal from "./Reveal";
 const stats = [
   { v: "🇬🇧 UK", l: "GBP-first, UK benchmarks built in" },
   { v: "<60s", l: "to your first insight" },
-  { v: "5", l: "focused tabs — no clutter" },
+  { v: "5", l: "focused tabs, no clutter" },
   { v: "£0", l: "to download · Premium optional" },
 ];
 

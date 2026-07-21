@@ -23,5 +23,5 @@ yarn-debug.log*
 yarn-error.log*
 .git.backup
 
-# Local design handoff notes — never commit
+# Local design handoff notes, never commit
 DESIGN.md
